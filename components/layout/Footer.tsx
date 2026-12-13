@@ -111,10 +111,10 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+919911187798"
                   className={`${mutedTextColor} ${hoverColor} transition-colors`}
                 >
-                 +91 98765 43210
+                 +91 99111 87798
                 </a>
               </li>
             </ul>
