@@ -53,11 +53,11 @@ export default function AboutUsTwo() {
               className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold leading-relaxed"
               style={{ color: isDark ? "#FFFFFF" : "#000000" }}
             >
-              Crafting Pure Himalayan  Wellness
+              Bringing the Himalayas
               <br />
-              That Connects You to
+              Into Your Home
               <br />
-              Nature's Essence
+              and Every Journey
             </h2>
           </div>
 
@@ -67,7 +67,7 @@ export default function AboutUsTwo() {
               className="text-base sm:text-lg md:text-xl leading-relaxed max-w-2xl"
               style={{ color: isDark ? "#FFFFFF" : "#000000" }}
             >
-              We're a Himalayan brand focused on crafting pure, handcrafted products that honor traditional methods and preserve village heritage. Every product tells the story of the land it comes from.
+              We're a Himalayan brand with roots in village heritage, making essential oil and car perfume diffusers that are part of your everyday life.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-10 pt-4">

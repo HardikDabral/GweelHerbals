@@ -209,13 +209,13 @@ export function Talents() {
             className="text-xs mb-1.5 uppercase tracking-widest font-bold text-center"
             style={{ color: isDark ? "#FEBE10" : "#000000" }}
           >
-            PURE HIMALAYAN
+            OUR PRODUCTS
           </p>
           <h2
             className="text-2xl sm:text-3xl md:text-4xl font-semibold text-center "
             style={{ color: isDark ? "#FEBE10" : "#000000" }}
           >
-            From Farm to Bottle
+            For Home and Car
           </h2>
         </div>
 

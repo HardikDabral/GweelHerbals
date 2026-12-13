@@ -210,7 +210,7 @@ export default function ShopPage() {
                             <div className={`p-8 rounded-[40px] relative overflow-hidden group ${isDark ? "bg-white/[0.01] border border-white/5" : "bg-black/[0.01] border border-black/5"}`}>
                                 <div className={`absolute top-0 right-0 w-32 h-32 blur-[60px] -mr-16 -mt-16 transition-all duration-700 ${isDark ? "bg-white/10 group-hover:bg-white/20" : "bg-black/10 group-hover:bg-black/20"}`} />
                                 <h4 className={`text-sm font-bold tracking-tight mb-2 ${goldText}`}>Himalayan Origin</h4>
-                                <p className="text-[11px] text-neutral-500 leading-relaxed font-light">Every vessel in our archives is hand-filled in Pauri Garhwal. Pure mountain soul, bottled for your sanctuary.</p>
+                                <p className="text-[11px] text-neutral-500 leading-relaxed font-light">Born in Pauri Garhwal, made for your home and your journeys.</p>
                             </div>
                         </div>
                     </aside>

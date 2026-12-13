@@ -20,8 +20,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Gweel Herbals - Pure Himalayan Wellness",
-  description: "Discover the essence of purity with Gweel Herbals. 100% organic, farm-to-bottle lemongrass essential oils, herbal teas, and natural fragrances from Pauri Garhwal.",
+  title: "Gweel Herbals - Essential Oils & Car Perfumes",
+  description: "Gweel Herbals is a Himalayan brand from Pauri Garhwal, offering essential oil for your home and luxury perfume diffusers for your car.",
 };
 
 export default function RootLayout({

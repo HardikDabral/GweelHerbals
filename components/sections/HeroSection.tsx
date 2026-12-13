@@ -159,7 +159,7 @@ export function HeroSection() {
                   animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                   transition={{ duration: 0.8, delay: 0.5 }}
                 >
-                  Pure Himalayan Lemongrass
+                  Himalayan Essentials
                 </motion.span>
                 <br />
                 <motion.span
@@ -168,7 +168,7 @@ export function HeroSection() {
                   animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                   transition={{ duration: 0.8, delay: 0.7 }}
                 >
-                  Rituals for Discerning Homes
+                  for Your Home and Car
                 </motion.span>
               </motion.h1>
 
@@ -178,11 +178,11 @@ export function HeroSection() {
                 variants={itemVariants}
                 transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
               >
-                Transform quiet Himalayan evenings into spa-like calm with slow rituals.
+                Lemongrass essential oil for your home, luxury diffusers for your car.
                 <br />
-                Limited-batch distillation, handpicked from mountain fields.
+                Fresh, floral, fruity, citrus and woody, to match every mood.
                 <br />
-                Crafted for those who seek more than mass-produced wellness.
+                Crafted for those who want every space to leave an impression.
               </motion.p>
 
               {/* Button with scale and glow effect */}
@@ -226,7 +226,7 @@ export function HeroSection() {
                     e.currentTarget.style.background = "#FEBE10";
                     e.currentTarget.style.boxShadow = "0 8px 24px rgba(254, 190, 16, 0.5), 0 0 40px rgba(254, 190, 16, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2)";
                   }}
-                  aria-label="Explore our pure herbal products"
+                  aria-label="Explore our products"
                 >
                   <Link href="/#products" className="relative z-10">
                     <motion.span
@@ -266,7 +266,7 @@ export function HeroSection() {
                 variants={itemVariants}
                 transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
               >
-                <span className="font-bold">100%</span> Organic & Chemical-Free
+                Essential Oils &bull; Car Perfumes &bull; Diffusers
               </motion.p>
             </motion.div>
           </motion.div>

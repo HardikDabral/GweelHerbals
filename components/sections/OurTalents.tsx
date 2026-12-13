@@ -52,9 +52,9 @@ const talents: Talent[] = [
   },
   {
     id: 6,
-    name: "Herbal Teas",
-    category: "Mountain Fresh",
-    image: "/images/talents/box5.jpeg",
+    name: "Car Perfumes",
+    category: "Luxury Diffusers",
+    image: "/images/talents/carDiffuser.jpeg",
     gridSpan: "col-span-1 md:col-span-1 row-span-1",
   },
   {
@@ -258,13 +258,13 @@ export default function OurTalents() {
             className="text-2xl sm:text-3xl md:text-4xl font-semibold"
             style={{ color: isDark ? "#FEBE10" : "#000000" }}
           >
-            Curated for Your Wellness
+            Curated for Your Senses
           </h2>
           <p
             className="mt-3 text-base sm:text-lg max-w-3xl mx-auto"
             style={{ color: isDark ? "rgba(255,255,255,0.7)" : "rgba(0,0,0,0.7)" }}
           >
-            From steam-distilled essential oils to handcrafted candles and natural fragrances, explore our collection of 100% organic, farm-to-bottle wellness products.
+            From lemongrass essential oil to luxury car diffusers, explore our collection.
           </p>
         </div>
 
@@ -323,8 +323,8 @@ export default function OurTalents() {
           <div className="hidden lg:block relative" style={{ perspective: "1000px" }}>
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-5 sm:gap-6 md:gap-8 auto-rows-fr">
               {talents.map((talent, index) => {
-                // Add empty placeholder before Herbal Teas to maintain grid positions
-                const isComedians = talent.id === 6 && talent.name === "Herbal Teas";
+                // Add empty placeholder before Car Perfumes to maintain grid positions
+                const isComedians = talent.id === 6 && talent.name === "Car Perfumes";
                 return (
                   <React.Fragment key={talent.id}>
                     {isComedians && (

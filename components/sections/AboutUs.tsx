@@ -31,7 +31,7 @@ const services: Service[] = [
     id: "farm-to-bottle",
     title: "From Land to Truth",
     description:
-      "From traditional steam distillation came pure essential oil. From handpicked leaves came soothing teas. From renewed faith came a brand rooted in truth. Every drop captures the crisp, citrusy aroma of our revival.",
+      "Lemongrass oil, steam-distilled the traditional way, was our first chapter. The range has since grown to car perfumes, from lavender and mandarin to oud and ocean breeze.",
     icon: Droplets,
   },
   {
@@ -100,7 +100,7 @@ export default function AboutUs() {
             className="max-w-3xl mx-auto text-base sm:text-lg leading-relaxed text-center"
             style={{ color: isDark ? "#FFFFFF" : "#000000" }}
           >
-            At Gweel Herbal, we grow our own lemongrass and craft every product with pure ingredients, honest processes, and deep connection to the land.
+            Our journey began with lemongrass in the hills. Today we make products for your home, your workspace and your car.
           </p>
         </div>
 

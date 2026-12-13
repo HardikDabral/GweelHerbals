@@ -12,35 +12,39 @@ type FaqItem = {
 
 const faqs: FaqItem[] = [
   {
-    question: "What makes Gweel Herbal products different from others?",
+    question: "What is Gweel Herbals?",
     answer:
-      "Gweel Herbal is a farm-to-bottle brand. We grow our own lemongrass organically on family-owned land and craft every product with pure, natural ingredients.",
+      "Gweel Herbals is a brand from Pauri Garhwal. We make essential oil for your home and workspace, and perfume diffusers for your car.",
+  },
+  {
+    question: "What products does Gweel Herbals offer?",
+    answer:
+      "We offer a lemongrass essential oil and six luxury car perfume diffusers.",
     bullets: [
-      "100% organic cultivation with zero chemicals or pesticides",
-      "Hand-selected leaves steam-distilled in small batches for maximum potency",
-      "No synthetic additives, artificial fragrances, or harmful chemicals",
-      "Sustainable, eco-friendly processes from farm to your home",
+      "Car fragrances: Ocean Breeze, Lemongrass Mist, Berry Velvet, Lavender Serenity, Royalé Oud and Mandarin Zest",
+      "Essential oil: Lemongrass Aroma Essence, 15 ml",
     ],
   },
   {
-    question: "Are your products really 100% natural and organic?",
-    answer:
-      "Yes! Every Gweel Herbal product is made from pure, organically grown lemongrass. We use steam distillation to extract essential oils and handcraft our candles and fragrances with only natural plant extracts. No synthetics, ever.",
+    question: "Which car fragrance should I choose?",
+    answer: "Pick by the mood you like:",
+    bullets: [
+      "Fresh and aquatic: Ocean Breeze",
+      "Citrus: Mandarin Zest or Lemongrass Mist",
+      "Sweet and fruity: Berry Velvet",
+      "Soft floral: Lavender Serenity",
+      "Warm and woody: Royalé Oud",
+    ],
   },
   {
-    question: "What products does Gweel Herbal offer?",
+    question: "How should I use the lemongrass essential oil?",
     answer:
-      "We offer an expanded range of premium wellness products. While our Lemongrass oil remains our hero product, we now feature a diverse collection of essential oils including Orange, Lavender, Raspberry, Ocean Breeze, and Purple Oud. Our range also notably includes car diffusers, handcrafted aroma candles, room sprays, and exclusive gift sets. All products are 100% natural and therapeutic.",
+      "Add a few drops to a diffuser or humidifier for home fragrance and aromatherapy. It is undiluted, so always dilute it before any contact with skin.",
   },
   {
-    question: "How should I use lemongrass essential oil?",
+    question: "How do I order Gweel Herbals products?",
     answer:
-      "Our lemongrass essential oil is versatile and therapeutic. Add a few drops to a diffuser for aromatherapy, mix with carrier oils for massage, use in DIY skincare, or add to cleaning solutions for a fresh, natural scent. Always dilute before topical use.",
-  },
-  {
-    question: "How do I order Gweel Herbal products?",
-    answer:
-      "You can browse our product range on our website and place orders directly. We offer secure payment options and ship across India. For bulk orders or custom gift sets, please contact us directly for special pricing.",
+      "You can browse our product range on our website and place orders directly. We offer secure payment options and ship across India. For bulk orders, please contact us directly for special pricing.",
   },
 ];
 

@@ -49,7 +49,7 @@ export function Footer() {
               Gweel Herbals
             </h3>
             <p className={`text-sm ${mutedTextColor} leading-relaxed mb-6`}>
-              Cultivating wellness from the ground up. 100% organic, farm-to-bottle herbal products crafted with care for your pure lifestyle.
+              A Himalayan brand making essential oil for your home and perfume diffusers for your car.
             </p>
           </div>
 
