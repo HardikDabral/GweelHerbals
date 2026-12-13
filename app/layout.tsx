@@ -10,7 +10,7 @@ import { Footer } from "@/components/layout/Footer";
 // page source), so the live ID is the default and the env var is only there
 // to point a staging deploy at a different property.
 const GA_MEASUREMENT_ID =
-  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-CKVR1K03R5";
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-RBRM01J07Z";
 
 const manrope = Manrope({
   subsets: ["latin"],
